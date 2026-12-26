@@ -1,0 +1,15 @@
+# Cấu hình triển khai trên Render: https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: am-thuc-nhat-bon-xu-viet
+    runtime: node
+    plan: free
+    region: singapore
+    # Thực đơn được nạp lại từ seed-data.js mỗi lần triển khai; giỏ hàng bắt đầu trống.
+    buildCommand: npm ci && npm run db:reset
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
+    envVars:
+      - key: HOST
+        value: 0.0.0.0

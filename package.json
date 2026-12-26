@@ -1,0 +1,19 @@
+{
+  "name": "tokyo-food-website",
+  "version": "1.0.0",
+  "description": "Website giới thiệu nhà hàng Ẩm Thực Nhật Bổn Xứ Việt",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "db:init": "node scripts/init-db.js",
+    "db:reset": "node scripts/init-db.js --reset",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22 <27"
+  },
+  "dependencies": {
+    "better-sqlite3": "^13.2.0"
+  }
+}

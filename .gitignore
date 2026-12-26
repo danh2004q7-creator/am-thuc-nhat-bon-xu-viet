@@ -1,0 +1,11 @@
+node_modules/
+
+# Database được tạo lại bằng "npm run db:init" từ database/seed-data.js
+database/*.sqlite
+database/*.sqlite-*
+
+# Cấu hình riêng và mã bí mật
+.env
+.env.*
+
+*.log
